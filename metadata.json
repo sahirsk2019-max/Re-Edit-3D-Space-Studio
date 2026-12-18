@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Vane — 3D Space Studio",
+  "description": "Client studio for uploading blank space photos to explore interactive 3D interior mockups, customize finishes, compare before-and-after views, and review furniture specifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
